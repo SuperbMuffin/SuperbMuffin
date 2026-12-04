@@ -2,7 +2,7 @@ I make stuff!
 ---
 
 <!-- DAD_JOKE_START -->
-> I used to hate facial hair, but then it grew on me.
+> Someone broke into my house last night and stole my limbo trophy. How low can you go?
 
-*Added at: December 03, 2026 at 10:54 UTC, by [this action](https://github.com/SuperbMuffin/SuperbMuffin/blob/main/.github/workflows/dad_joke_action.yml)*
+*Added at: December 04, 2026 at 17:39 UTC, by [this action](https://github.com/SuperbMuffin/SuperbMuffin/blob/main/.github/workflows/dad_joke_action.yml)*
 <!-- DAD_JOKE_END -->
