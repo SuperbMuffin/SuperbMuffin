@@ -2,7 +2,7 @@ I make stuff!
 ---
 
 <!-- DAD_JOKE_START -->
-> What happens when you anger a brain surgeon? They will give you a piece of your mind.
+> I got a reversible jacket for Christmas, I can't wait to see how it turns out.
 
-*Added at: December 20, 2026 at 14:59 UTC, by [this action](https://github.com/SuperbMuffin/SuperbMuffin/blob/main/.github/workflows/dad_joke_action.yml)*
+*Added at: December 21, 2026 at 18:32 UTC, by [this action](https://github.com/SuperbMuffin/SuperbMuffin/blob/main/.github/workflows/dad_joke_action.yml)*
 <!-- DAD_JOKE_END -->
