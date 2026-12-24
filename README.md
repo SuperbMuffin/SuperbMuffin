@@ -2,7 +2,7 @@ I make stuff!
 ---
 
 <!-- DAD_JOKE_START -->
-> There's not really any training for garbagemen. They just pick things up as they go.
+> A bartender broke up with her boyfriend, but he kept asking her for another shot.
 
-*Added at: December 23, 2026 at 16:13 UTC, by [this action](https://github.com/SuperbMuffin/SuperbMuffin/blob/main/.github/workflows/dad_joke_action.yml)*
+*Added at: December 24, 2026 at 16:02 UTC, by [this action](https://github.com/SuperbMuffin/SuperbMuffin/blob/main/.github/workflows/dad_joke_action.yml)*
 <!-- DAD_JOKE_END -->
